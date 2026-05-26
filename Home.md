@@ -58,4 +58,4 @@
 <h2>Contacto</h2>
 <p><strong>Desarrollador:</strong> Darlyng Mateo<br>
 <strong>Email:</strong> mateodarlyng5@gmail.com<br>
-<strong>Repositorio:</strong> https://github.com/darlyng405/Pagina-IPMHU-</p></body></html># SIA-IPMHU Frontend
+<strong>Repositorio:</strong> https://github.com/darlyng405/Pagina-IPMHU-</p></body></html>
