@@ -49,9 +49,6 @@
 | Backend | Render.com | Variable en `api.js` |
 | Base de datos | Supabase (PostgreSQL) | Gestionada desde backend |
 
----
-
-## Contacto
 
 <hr>
 <h2>Contacto</h2>
