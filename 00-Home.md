@@ -84,6 +84,6 @@ Esta documentación está dirigida a desarrolladores que trabajan o van a trabaj
 
 ## Contacto
 
-**Desarrollador:** Darlyn  
+**Desarrollador:** Darlyng Mateo
 **Email:** mateodarlyng5@gmail.com  
 **Repositorio:** https://github.com/darlyng405/Pagina-IPMHU-
