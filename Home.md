@@ -1,5 +1,5 @@
 <html><head></head><body><h1>SIA-IPMHU Frontend — Documentación Técnica</h1>
-<p>Bienvenido a la wiki técnica del frontend del Sistema de Información Académica del Instituto Politécnico Max Henrríquez Ureña (IPMHU).</p>
+<p>Bienvenido a la wiki técnica del frontend del Sistema Interno Académico **(SIA)** del Instituto Politécnico Max Henrríquez Ureña (IPMHU).</p>
 <p>Esta documentación está dirigida a desarrolladores que trabajan o van a trabajar en el proyecto. Cubre la arquitectura, decisiones de diseño, funcionamiento interno de cada módulo, convenciones de código y guías para extender el sistema.</p>
 <hr>
 <h2>Índice General</h2>
