@@ -2,7 +2,6 @@
 <p>Bienvenido a la wiki técnica del frontend del Sistema Interno Académico (SIA) del Instituto Politécnico Max Henrríquez Ureña (IPMHU).</p>
 <p>Esta documentación está dirigida a desarrolladores que trabajan o van a trabajar en el proyecto. Cubre la arquitectura, decisiones de diseño, funcionamiento interno de cada módulo, convenciones de código y guías para extender el sistema.</p>
 <hr>
-<h2>Índice General</h2>
 
 
 ---
@@ -59,4 +58,4 @@
 <h2>Contacto</h2>
 <p><strong>Desarrollador:</strong> Darlyng Mateo<br>
 <strong>Email:</strong> mateodarlyng5@gmail.com<br>
-<strong>Repositorio:</strong> https://github.com/darlyng405/Pagina-IPMHU-</p></body></html># SIA-IPMHU Frontend — Documentación Técnica
+<strong>Repositorio:</strong> https://github.com/darlyng405/Pagina-IPMHU-</p></body></html># SIA-IPMHU Frontend
