@@ -11,9 +11,6 @@
 <strong>Email:</strong> mateodarlyng5@gmail.com<br>
 <strong>Repositorio:</strong> https://github.com/darlyng405/Pagina-IPMHU-</p></body></html># SIA-IPMHU Frontend — Documentación Técnica
 
-Bienvenido a la wiki técnica del frontend del Sistema de Información Académica del Instituto Politécnico Max Henrríquez Ureña (IPMHU).
-
-Esta documentación está dirigida a desarrolladores que trabajan o van a trabajar en el proyecto. Cubre la arquitectura, decisiones de diseño, funcionamiento interno de cada módulo, convenciones de código y guías para extender el sistema.
 
 ---
 
