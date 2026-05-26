@@ -5,13 +5,6 @@
 <h2>Índice General</h2>
 
 
-<hr>
-<h2>Contacto</h2>
-<p><strong>Desarrollador:</strong> Darlyng Mateo<br>
-<strong>Email:</strong> mateodarlyng5@gmail.com<br>
-<strong>Repositorio:</strong> https://github.com/darlyng405/Pagina-IPMHU-</p></body></html># SIA-IPMHU Frontend — Documentación Técnica
-
-
 ---
 
 ## Índice General
@@ -62,6 +55,8 @@
 
 ## Contacto
 
-**Desarrollador:** Darlyng Mateo
-**Email:** mateodarlyng5@gmail.com  
-**Repositorio:** https://github.com/darlyng405/Pagina-IPMHU-
+<hr>
+<h2>Contacto</h2>
+<p><strong>Desarrollador:</strong> Darlyng Mateo<br>
+<strong>Email:</strong> mateodarlyng5@gmail.com<br>
+<strong>Repositorio:</strong> https://github.com/darlyng405/Pagina-IPMHU-</p></body></html># SIA-IPMHU Frontend — Documentación Técnica
