@@ -4,25 +4,6 @@
 <hr>
 <h2>Índice General</h2>
 
-# | Página | Descripción
--- | -- | --
-1 | Arquitectura General | Visión de alto nivel del sistema completo
-2 | Autenticación y Sesión | Login, JWT, store reactivo, logout automático
-3 | Router y Navegación | Sistema de routing, sidebar dinámico, vistas por rol
-4 | API Layer | api.js, authFetch, manejo de errores, PDFs
-5 | Store | Estado global reactivo, por qué no localStorage
-6 | UI Layer | ui.js, funciones de render, sanitización XSS
-7 | docenteView.js | Módulo del rol Docente
-8 | estudianteView.js | Módulo del rol Estudiante
-9 | orientacionView.js | Módulo del rol Orientación
-10 | coordinacionView.js | Módulo del rol Coordinación
-11 | adminView.js | Módulo del rol Admin
-12 | Pases de Salida y PDF | Flujo completo del módulo de pases
-13 | Seguridad Frontend | XSS, almacenamiento, validaciones, CORS
-14 | Convenciones de Código | Nomenclatura, patrones, estructura
-15 | Guía para Agregar Funcionalidades | Cómo extender el sistema correctamente
-16 | Historial de Versiones | Changelog técnico por versión
-
 
 <hr>
 <h2>Contacto</h2>
